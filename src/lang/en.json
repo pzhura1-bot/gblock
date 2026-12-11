@@ -74,5 +74,6 @@
   "legalPage.effective": "Effective",
   "legalPage.onThisPage": "On this page",
   "legalPage.footerNote": "This is a shortened demo version of the document. Full terms are available on request.",
-  "projects.classicShort": "Classic view"
+  "projects.classicShort": "Classic view",
+  "projects.gridHeading": "Project cards"
 }

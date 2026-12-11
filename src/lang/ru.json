@@ -260,6 +260,7 @@
   "projects.marketStatusText": "Data Rooms и скоринг — на старте. Дилфлоу и знакомства — после открытия рынка.",
   "projects.filters": "Фильтры",
   "projects.projectsCount": "проектов",
+  "projects.gridHeading": "Карточки проектов",
   "projects.assetClass": "Класс актива",
   "projects.allClasses": "Все классы",
   "projects.classic": "Классический (equity / SAFE)",

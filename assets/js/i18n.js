@@ -75,7 +75,8 @@ window.GB_I18N = {
     "legalPage.effective": "Effective",
     "legalPage.onThisPage": "On this page",
     "legalPage.footerNote": "This is a shortened demo version of the document. Full terms are available on request.",
-    "projects.classicShort": "Classic view"
+    "projects.classicShort": "Classic view",
+    "projects.gridHeading": "Project cards"
   },
   "ru": {
     "a11y.skip": "Перейти к содержанию",
@@ -339,6 +340,7 @@ window.GB_I18N = {
     "projects.marketStatusText": "Data Rooms и скоринг — на старте. Дилфлоу и знакомства — после открытия рынка.",
     "projects.filters": "Фильтры",
     "projects.projectsCount": "проектов",
+    "projects.gridHeading": "Карточки проектов",
     "projects.assetClass": "Класс актива",
     "projects.allClasses": "Все классы",
     "projects.classic": "Классический (equity / SAFE)",
