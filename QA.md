@@ -67,6 +67,16 @@ python3 -m unittest discover -s tests -v
 | Reduced motion | CSS-правила и JS-ветки отключают анимации/авто-ротацию | Pass (код + media query) |
 | Печать | print-стили скрывают интерфейс, оставляют текст документа | Pass (CSS review) |
 
+## Публикация на GitHub Pages
+
+- Репозиторий: `pzhura1-bot/gblock` (public), ветка `main`, источник Pages — корень.
+- Pages build: `built`, опубликовано 53 файла; в ветке нет `backend/data/`, `__pycache__` и токенов.
+- Live-проверка: 5/5 ключевых ресурсов (HTML, CSS, JS, SVG, projects.html) отвечают 200 с корректным MIME.
+- `https://pzhura1-bot.github.io/gblock/` — 200, заголовок и RU-контент на месте, ошибок в консоли нет.
+- `https://pzhura1-bot.github.io/gblock/backend/data/leads.jsonl` — 404.
+- Live-форма: `POST /api/leads` на Pages возвращает 404 → форма показывает «Демо-режим: заявка сохранена в этом браузере», запись появляется в `localStorage`, на сервер ничего не уходит.
+- Live EN/RU: переключение обновляет заголовок, H1, CTA, `<html lang>` и `localStorage`.
+
 ## API: фактические ответы
 
 | Запрос | Ответ |
