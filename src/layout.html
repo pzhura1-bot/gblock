@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0d09">
+    <meta name="color-scheme" content="dark">
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}">
+    <meta property="og:site_name" content="GBlock">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{TITLE}}">
+    <meta property="og:description" content="{{DESCRIPTION}}">
+    <meta property="og:image" content="assets/img/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{TITLE}}">
+    <meta name="twitter:description" content="{{DESCRIPTION}}">
+    <meta name="twitter:image" content="assets/img/og-cover.png">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/boot.js"></script>
+    {{HEAD_EXTRA}}
+</head>
+<body data-page="{{PAGE}}" data-title-key="{{TITLE_KEY}}" data-description-key="{{DESC_KEY}}">
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+    {{SPRITE}}
+    {{HEADER}}
+
+    <main id="main" tabindex="-1">
+        {{CONTENT}}
+    </main>
+
+    {{FOOTER}}
+
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+        <div class="page-transition__inner">
+            <span class="brand-cube brand-cube--lg" aria-hidden="true"></span>
+            <span class="page-transition__word">GBlock</span>
+        </div>
+    </div>
+
+    <div class="toast-stack" id="toasts" role="status" aria-live="polite" aria-atomic="false"></div>
+
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" hidden>
+        <div class="cookie-banner__icon" aria-hidden="true">
+            <svg><use href="#icon-cookie"></use></svg>
+        </div>
+        <div class="cookie-banner__copy">
+            <h2 id="cookieTitle" data-i18n="cookie.title">A quiet cookie note</h2>
+            <p data-i18n="cookie.text">We use essential storage to remember your language and preferences. No advertising trackers.</p>
+        </div>
+        <div class="cookie-banner__actions">
+            <button class="btn btn-ghost btn-sm" type="button" data-cookie="essential" data-i18n="cookie.essential">Essential only</button>
+            <button class="btn btn-gold btn-sm" type="button" data-cookie="all" data-i18n="cookie.accept">Accept</button>
+        </div>
+    </div>
+
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>
+        <svg><use href="#icon-arrow-up"></use></svg>
+    </button>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/legal-data.js"></script>
+    <script src="assets/js/app.js"></script>
+    {{SCRIPTS_EXTRA}}
+</body>
+</html>

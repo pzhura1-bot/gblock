@@ -1,0 +1,508 @@
+<section class="page-hero page-hero--scoring">
+    <div class="page-hero__aura" aria-hidden="true"></div>
+    <div class="container scoring-hero">
+        <div class="scoring-hero__copy">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="scoringPage.eyebrow">Potential × Readiness</span></div>
+            <h1 class="page-title" data-reveal style="--delay: .05s">
+                <span data-i18n="scoringPage.titleA">See your startup</span>
+                <em data-i18n="scoringPage.titleB">on both axes.</em>
+            </h1>
+            <p class="page-lead" data-reveal style="--delay: .1s" data-i18n="scoringPage.lead">
+                Structured scoring for your startup — built to show how large the opportunity can become and how ready the company is to fundraise now.
+            </p>
+            <div class="scoring-hero__points" data-reveal style="--delay: .15s">
+                <span><svg aria-hidden="true"><use href="#icon-chart"></use></svg><span data-i18n="scoringPage.point1">Two scores, 0–150 each</span></span>
+                <span><svg aria-hidden="true"><use href="#icon-command"></use></svg><span data-i18n="scoringPage.point2">Roadmap to the next grade</span></span>
+                <span><svg aria-hidden="true"><use href="#icon-lock"></use></svg><span data-i18n="scoringPage.point3">Private until you publish</span></span>
+            </div>
+            <div class="scoring-hero__actions" data-reveal style="--delay: .2s">
+                <a class="btn btn-gold btn-lg" href="#score-form"><span data-i18n="scoringPage.ctaScore">Score your project</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+                <a class="btn btn-glass btn-lg" href="#report"><span data-i18n="scoringPage.ctaReport">What is in the report</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+        </div>
+
+        <div class="scoring-hero__card" data-reveal="right">
+            <div class="score-card score-card--compact neu-card">
+                <div class="score-card__top">
+                    <div class="score-card__company">
+                        <span class="score-card__mark">M</span>
+                        <div><strong>Meridian</strong><span data-i18n="homeScoring.companyMeta">Climate infrastructure · Seed</span></div>
+                    </div>
+                    <span class="chip chip--gold" data-i18n="scoringPage.beta">Beta</span>
+                </div>
+                <div class="scoring-hero__bigscore">
+                    <div>
+                        <span data-i18n="scoring.potential">Potential</span>
+                        <strong data-count="121">121</strong><small>/ 150</small>
+                    </div>
+                    <div>
+                        <span data-i18n="scoring.readiness">Readiness</span>
+                        <strong data-count="96">96</strong><small>/ 150</small>
+                    </div>
+                </div>
+                <div class="quadrant quadrant--compact" data-quadrant style="--x: 80.6%; --y: 64%">
+                    <span class="quadrant__label quadrant__label--tl">Q1</span>
+                    <span class="quadrant__label quadrant__label--tr">Q2</span>
+                    <span class="quadrant__label quadrant__label--bl">Q3</span>
+                    <span class="quadrant__label quadrant__label--br">Q4</span>
+                    <span class="quadrant__axis quadrant__axis--x" data-i18n="scoring.readiness">Readiness</span>
+                    <span class="quadrant__axis quadrant__axis--y" data-i18n="scoring.potential">Potential</span>
+                    <span class="quadrant__dot"><i></i></span>
+                </div>
+                <div class="score-card__foot">
+                    <span data-i18n="scoringPage.heroFoot">Illustrative position. A score is not a valuation or a forecast.</span>
+                    <span class="score-card__hash">SC-1</span>
+                </div>
+            </div>
+            <div class="scoring-hero__stamp">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="scoringPage.requiresPro">Requires a Pro Data Room subscription</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section scoring-disclaimer-strip">
+    <div class="container">
+        <div class="disclaimer-bar" data-reveal>
+            <span class="disclaimer-bar__icon"><svg aria-hidden="true"><use href="#icon-eye"></use></svg></span>
+            <p data-i18n="scoringPage.disclaimer">
+                Beta. Scoring is an automated, rubric-based evaluation built from Data Room information and the owner’s answers. GBlock does not independently verify every input. It is not investment advice, a valuation, a forecast or a credit rating.
+            </p>
+            <a href="legal.html#scoring" data-i18n="scoringPage.disclaimerLink">Read the Scoring Disclaimer</a>
+        </div>
+    </div>
+</section>
+
+<section class="section axes-section" id="axes">
+    <div class="container">
+        <div class="section-head section-head--split">
+            <div>
+                <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="axes.eyebrow">Two separate axes</span></div>
+                <h2 class="section-title" data-reveal style="--delay: .06s">
+                    <span data-i18n="axes.titleA">One number hides the gap.</span><br>
+                    <em data-i18n="axes.titleB">Two show it.</em>
+                </h2>
+            </div>
+            <p class="section-intro" data-reveal="right" data-i18n="axes.intro">
+                Potential and Readiness stay visible, so one blended number cannot hide an execution gap. Read both scores alongside the dimension evidence.
+            </p>
+        </div>
+
+        <div class="axes-grid">
+            <div class="axes-chart-card neu-card" data-reveal>
+                <div class="axes-chart-card__head">
+                    <span data-i18n="axes.chartTitle">Potential vs Readiness</span>
+                    <span class="chip" data-i18n="axes.illustrative">Illustrative</span>
+                </div>
+                <div class="big-quadrant" aria-hidden="true">
+                    <span class="big-quadrant__axis big-quadrant__axis--x" data-i18n="scoring.readiness">Readiness →</span>
+                    <span class="big-quadrant__axis big-quadrant__axis--y" data-i18n="scoring.potential">Potential →</span>
+                    <div class="big-quadrant__cell big-quadrant__cell--q1"><span>Q1</span><small data-i18n="quadrant.q1">Higher potential · Lower readiness</small></div>
+                    <div class="big-quadrant__cell big-quadrant__cell--q2"><span>Q2</span><small data-i18n="quadrant.q2">Higher potential · Higher readiness</small></div>
+                    <div class="big-quadrant__cell big-quadrant__cell--q3"><span>Q3</span><small data-i18n="quadrant.q3">Lower potential · Lower readiness</small></div>
+                    <div class="big-quadrant__cell big-quadrant__cell--q4"><span>Q4</span><small data-i18n="quadrant.q4">Lower potential · Higher readiness</small></div>
+                    <span class="big-quadrant__mid" aria-hidden="true"></span>
+                    <span class="big-quadrant__point" style="--x: 80.6%; --y: 64%"><i></i><b>Meridian</b></span>
+                    <span class="big-quadrant__scale big-quadrant__scale--x">0</span>
+                    <span class="big-quadrant__scale big-quadrant__scale--x big-quadrant__scale--max">150</span>
+                    <span class="big-quadrant__scale big-quadrant__scale--y">0</span>
+                    <span class="big-quadrant__scale big-quadrant__scale--y big-quadrant__scale--max">150</span>
+                </div>
+                <p class="axes-chart-card__note" data-i18n="axes.note">Both axes: 0–150. The midpoint at 75 is a visual guide. Quadrants do not assign a project stage, category or investment rating.</p>
+            </div>
+
+            <div class="axes-cards">
+                <article class="axis-card neu-card" data-reveal style="--delay: .06s">
+                    <div class="axis-card__top">
+                        <span class="axis-card__icon"><svg><use href="#icon-spark"></use></svg></span>
+                        <span class="axis-card__range" data-i18n="axes.range">0–150</span>
+                    </div>
+                    <h3 data-i18n="scoring.potential">Potential</h3>
+                    <p data-i18n="axes.potentialText">How large the opportunity can become.</p>
+                    <div class="axis-meter"><i style="--w: 80.6%"></i><span>121</span></div>
+                </article>
+                <article class="axis-card neu-card" data-reveal style="--delay: .12s">
+                    <div class="axis-card__top">
+                        <span class="axis-card__icon axis-card__icon--sage"><svg><use href="#icon-bolt"></use></svg></span>
+                        <span class="axis-card__range" data-i18n="axes.range">0–150</span>
+                    </div>
+                    <h3 data-i18n="scoring.readiness">Readiness</h3>
+                    <p data-i18n="axes.readinessText">How ready the company is to fundraise now.</p>
+                    <div class="axis-meter axis-meter--sage"><i style="--w: 64%"></i><span>96</span></div>
+                </article>
+                <div class="axes-gap neu-card neu-card--inset" data-reveal style="--delay: .18s">
+                    <span data-i18n="axes.gapLabel">The gap</span>
+                    <strong>25 <small data-i18n="axes.points">points</small></strong>
+                    <p data-i18n="axes.gapText">Readiness trails Potential. That is where the roadmap starts.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section scoring-lab-section" id="lab">
+    <div class="container">
+        <div class="section-head section-head--split">
+            <div>
+                <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="lab.eyebrow">Try the logic</span></div>
+                <h2 class="section-title" data-reveal style="--delay: .06s">
+                    <span data-i18n="lab.titleA">Move the scores.</span><br>
+                    <em data-i18n="lab.titleB">See the story change.</em>
+                </h2>
+            </div>
+            <p class="section-intro" data-reveal="right" data-i18n="lab.intro">
+                A small interactive preview of how the two axes work together. It uses illustrative values only — not a real scoring engine.
+            </p>
+        </div>
+
+        <div class="lab-card neu-card" data-scoring-lab data-reveal>
+            <div class="lab-card__controls">
+                <div class="lab-slider">
+                    <div class="lab-slider__head">
+                        <label for="potentialRange" data-i18n="scoring.potential">Potential</label>
+                        <output id="potentialValue" for="potentialRange">121</output>
+                    </div>
+                    <input id="potentialRange" type="range" min="0" max="150" value="121" step="1" data-axis="potential">
+                    <div class="lab-slider__scale"><span>0</span><span>75</span><span>150</span></div>
+                </div>
+                <div class="lab-slider lab-slider--sage">
+                    <div class="lab-slider__head">
+                        <label for="readinessRange" data-i18n="scoring.readiness">Readiness</label>
+                        <output id="readinessValue" for="readinessRange">96</output>
+                    </div>
+                    <input id="readinessRange" type="range" min="0" max="150" value="96" step="1" data-axis="readiness">
+                    <div class="lab-slider__scale"><span>0</span><span>75</span><span>150</span></div>
+                </div>
+                <div class="lab-card__summary">
+                    <div>
+                        <span data-i18n="lab.quadrantLabel">Your quadrant</span>
+                        <strong data-lab-quadrant>Q2</strong>
+                    </div>
+                    <p data-lab-hint data-i18n="lab.q2hint">A large opportunity and a company prepared to show it.</p>
+                </div>
+                <div class="lab-card__presets">
+                    <span data-i18n="lab.presets">Presets</span>
+                    <button type="button" class="chip chip--button" data-preset="121,96" data-i18n="lab.presetMeridian">Meridian</button>
+                    <button type="button" class="chip chip--button" data-preset="140,62" data-i18n="lab.presetQ1">Q1 story</button>
+                    <button type="button" class="chip chip--button" data-preset="72,134" data-i18n="lab.presetQ4">Q4 story</button>
+                </div>
+            </div>
+            <div class="lab-card__visual">
+                <div class="curated-quadrant" data-lab-quadrant-map>
+                    <span class="curated-quadrant__q curated-quadrant__q--1">Q1<small data-i18n="quadrant.q1">Higher potential · Lower readiness</small></span>
+                    <span class="curated-quadrant__q curated-quadrant__q--2">Q2<small data-i18n="quadrant.q2">Higher potential · Higher readiness</small></span>
+                    <span class="curated-quadrant__q curated-quadrant__q--3">Q3<small data-i18n="quadrant.q3">Lower potential · Lower readiness</small></span>
+                    <span class="curated-quadrant__q curated-quadrant__q--4">Q4<small data-i18n="quadrant.q4">Lower potential · Higher readiness</small></span>
+                    <span class="curated-quadrant__scan" aria-hidden="true"></span>
+                    <span class="curated-quadrant__dot" data-lab-dot><i></i></span>
+                    <span class="curated-quadrant__x" data-i18n="scoring.readiness">Readiness →</span>
+                    <span class="curated-quadrant__y" data-i18n="scoring.potential">Potential →</span>
+                </div>
+                <div class="lab-readout">
+                    <div><span data-i18n="lab.total">Combined</span><strong><span data-lab-total>217</span><small>/ 300</small></strong></div>
+                    <div class="lab-readout__bar"><i data-lab-bar style="--w: 72.3%"></i></div>
+                    <p data-i18n="lab.disclaimer">Illustrative only. The real report connects each score to evidence and a roadmap.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section report-section" id="report">
+    <div class="container">
+        <div class="section-head section-head--split">
+            <div>
+                <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="report.eyebrow">Inside the report</span></div>
+                <h2 class="section-title" data-reveal style="--delay: .06s">
+                    <span data-i18n="report.titleA">A report</span><br>
+                    <em data-i18n="report.titleB">you can act on.</em>
+                </h2>
+            </div>
+            <p class="section-intro" data-reveal="right" data-i18n="report.intro">
+                The report keeps the headline signal compact, then connects it to dimension evidence, a quadrant and the next actions that can change the result.
+            </p>
+        </div>
+
+        <div class="report-tabs" data-tabs="report">
+            <div class="report-tabs__nav" role="tablist" aria-label="Report contents" data-reveal>
+                <button class="report-tab is-active" type="button" role="tab" id="report-tab-1" aria-controls="report-panel-1" aria-selected="true" data-tab="1">
+                    <span>SC-1</span><strong data-i18n="report.tab1">Dimension analysis</strong><svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+                <button class="report-tab" type="button" role="tab" id="report-tab-2" aria-controls="report-panel-2" aria-selected="false" data-tab="2" tabindex="-1">
+                    <span>SC-2</span><strong data-i18n="report.tab2">Illustrative fundraising scenario</strong><svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+                <button class="report-tab" type="button" role="tab" id="report-tab-3" aria-controls="report-panel-3" aria-selected="false" data-tab="3" tabindex="-1">
+                    <span>SC-3</span><strong data-i18n="report.tab3">Ordered improvement roadmap</strong><svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+                <button class="report-tab" type="button" role="tab" id="report-tab-4" aria-controls="report-panel-4" aria-selected="false" data-tab="4" tabindex="-1">
+                    <span>SC-4</span><strong data-i18n="report.tab4">Heuristic financial advisory</strong><svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+            </div>
+
+            <div class="report-panel-wrap neu-card" data-tab-panels data-reveal="right">
+                <div class="report-panel is-active" id="report-panel-1" role="tabpanel" aria-labelledby="report-tab-1" data-panel="1">
+                    <div class="report-panel__head">
+                        <span class="stage-label">SC-1 · <span data-i18n="report.fictionalExample">Fictional example</span></span>
+                        <span class="chip chip--gold">Meridian</span>
+                    </div>
+                    <h3 data-i18n="report.panel1Title">Dimension analysis</h3>
+                    <p data-i18n="report.panel1Text">Evidence-led dimension analysis: the result can be traced back to the submitted inputs and the versioned rubric.</p>
+                    <div class="dimension-list">
+                        <div class="dimension"><span data-i18n="report.dimTeam">Team</span><div class="dimension__bar"><i style="--w: 70%"></i></div><strong>42 / 60</strong></div>
+                        <div class="dimension"><span data-i18n="report.dimMarket">Market</span><div class="dimension__bar"><i style="--w: 74%"></i></div><strong>37 / 50</strong></div>
+                        <div class="dimension"><span data-i18n="report.dimProduct">Product</span><div class="dimension__bar"><i style="--w: 70%"></i></div><strong>28 / 40</strong></div>
+                        <div class="dimension"><span data-i18n="report.dimTraction">Traction</span><div class="dimension__bar"><i style="--w: 73%"></i></div><strong>33 / 45</strong></div>
+                        <div class="dimension"><span data-i18n="report.dimModel">Business model</span><div class="dimension__bar"><i style="--w: 74%"></i></div><strong>26 / 35</strong></div>
+                        <div class="dimension"><span data-i18n="report.dimCompetition">Competition</span><div class="dimension__bar"><i style="--w: 60%"></i></div><strong>15 / 25</strong></div>
+                    </div>
+                    <p class="report-panel__note" data-i18n="report.panel1Note">Each dimension shows its strength, the next evidence to add and the source document.</p>
+                </div>
+
+                <div class="report-panel" id="report-panel-2" role="tabpanel" aria-labelledby="report-tab-2" data-panel="2" hidden>
+                    <div class="report-panel__head">
+                        <span class="stage-label">SC-2 · <span data-i18n="report.fictionalExample">Fictional example</span></span>
+                        <span class="chip chip--gold" data-i18n="report.scenario">Scenario</span>
+                    </div>
+                    <h3 data-i18n="report.panel2Title">Illustrative fundraising scenario</h3>
+                    <p data-i18n="report.panel2Text">A transparent, heuristic scenario that shows how the current evidence translates into a fundraising narrative. It is not a valuation or a promise of success.</p>
+                    <div class="scenario">
+                        <div class="scenario__row"><span data-i18n="report.scenarioTarget">Indicative round</span><strong>€ 2.5 — 4.0 M</strong></div>
+                        <div class="scenario__row"><span data-i18n="report.scenarioUse">Use of proceeds</span><strong data-i18n="report.scenarioUseValue">Product · Go-to-market · Team</strong></div>
+                        <div class="scenario__row"><span data-i18n="report.scenarioMilestone">Next proof point</span><strong data-i18n="report.scenarioMilestoneValue">12 paid pilots</strong></div>
+                        <div class="scenario__note" data-i18n="report.scenarioNote">Figures are illustrative and depend on assumptions supplied by the company.</div>
+                    </div>
+                </div>
+
+                <div class="report-panel" id="report-panel-3" role="tabpanel" aria-labelledby="report-tab-3" data-panel="3" hidden>
+                    <div class="report-panel__head">
+                        <span class="stage-label">SC-3 · <span data-i18n="report.fictionalExample">Fictional example</span></span>
+                        <span class="chip chip--green" data-i18n="report.roadmap">Roadmap</span>
+                    </div>
+                    <h3 data-i18n="report.panel3Title">Ordered improvement roadmap</h3>
+                    <p data-i18n="report.panel3Text">Prioritised actions, ordered by expected impact on Readiness — so the next conversation starts with the strongest possible evidence.</p>
+                    <ol class="roadmap-list">
+                        <li><span>01</span><div><strong data-i18n="report.roadmap1">Convert pilots into recurring revenue</strong><p data-i18n="report.roadmap1Text">Attach signed contracts and 3 months of cohort data.</p></div><em>+12</em></li>
+                        <li><span>02</span><div><strong data-i18n="report.roadmap2">Document the hiring plan</strong><p data-i18n="report.roadmap2Text">Add a 12-month org chart and role-level budget.</p></div><em>+8</em></li>
+                        <li><span>03</span><div><strong data-i18n="report.roadmap3">Clarify unit economics</strong><p data-i18n="report.roadmap3Text">Show CAC, payback and gross margin by channel.</p></div><em>+5</em></li>
+                    </ol>
+                </div>
+
+                <div class="report-panel" id="report-panel-4" role="tabpanel" aria-labelledby="report-tab-4" data-panel="4" hidden>
+                    <div class="report-panel__head">
+                        <span class="stage-label">SC-4 · <span data-i18n="report.fictionalExample">Fictional example</span></span>
+                        <span class="chip" data-i18n="report.advisory">Advisory</span>
+                    </div>
+                    <h3 data-i18n="report.panel4Title">Heuristic financial advisory</h3>
+                    <p data-i18n="report.panel4Text">A concise, rubric-linked reading of the financial inputs, with the assumptions made visible. It is general information, not investment or tax advice.</p>
+                    <div class="advisory-grid">
+                        <div><span data-i18n="report.advisoryRunway">Runway</span><strong>14 <small data-i18n="report.months">months</small></strong></div>
+                        <div><span data-i18n="report.advisoryMargin">Gross margin</span><strong>68%</strong></div>
+                        <div><span data-i18n="report.advisoryGrowth">Reported growth</span><strong>3.2×</strong></div>
+                        <div><span data-i18n="report.advisoryConfidence">Evidence confidence</span><strong data-i18n="report.medium">Medium</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section process-section" id="how">
+    <div class="container">
+        <div class="section-head">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="process.eyebrow">How it works</span></div>
+            <h2 class="section-title" data-reveal style="--delay: .06s">
+                <span data-i18n="process.titleA">From context to a</span><br>
+                <em data-i18n="process.titleB">fundraise-ready surface.</em>
+            </h2>
+            <p class="section-intro section-intro--center" data-reveal style="--delay: .1s" data-i18n="process.intro">
+                One controlled flow connects the evidence you submit, the versioned rubric, the scoring report and the investor-facing project experience.
+            </p>
+        </div>
+
+        <ol class="process-grid">
+            <li class="process-step neu-card" data-reveal>
+                <span class="process-step__num">01</span>
+                <span class="process-step__icon"><svg><use href="#icon-doc"></use></svg></span>
+                <h3 data-i18n="process.step1">Submit company &amp; context</h3>
+                <p data-i18n="process.step1Text">Share company, team, market, product, traction and financial context.</p>
+            </li>
+            <li class="process-step neu-card" data-reveal style="--delay: .06s">
+                <span class="process-step__num">02</span>
+                <span class="process-step__icon"><svg><use href="#icon-check"></use></svg></span>
+                <h3 data-i18n="process.step2">Confirm scoring terms</h3>
+                <p data-i18n="process.step2Text">You confirm the scoring terms in your cabinet before the run. Scoring is ordered in a Pro Data Room.</p>
+            </li>
+            <li class="process-step neu-card" data-reveal style="--delay: .12s">
+                <span class="process-step__num">03</span>
+                <span class="process-step__icon"><svg><use href="#icon-command"></use></svg></span>
+                <h3 data-i18n="process.step3">Run the deterministic rubric</h3>
+                <p data-i18n="process.step3Text">The scoring engine evaluates weighted dimensions.</p>
+            </li>
+            <li class="process-step neu-card" data-reveal style="--delay: .18s">
+                <span class="process-step__num">04</span>
+                <span class="process-step__icon"><svg><use href="#icon-chart"></use></svg></span>
+                <h3 data-i18n="process.step4">Receive grades &amp; quadrant</h3>
+                <p data-i18n="process.step4Text">Read both scores, dimension evidence and the improvement roadmap.</p>
+            </li>
+            <li class="process-step neu-card" data-reveal style="--delay: .24s">
+                <span class="process-step__num">05</span>
+                <span class="process-step__icon"><svg><use href="#icon-users"></use></svg></span>
+                <h3 data-i18n="process.step5">Publish &amp; fundraise</h3>
+                <p data-i18n="process.step5Text">Control your project card, Data Room and investor communication.</p>
+            </li>
+        </ol>
+        <p class="process-note" data-reveal data-i18n="process.note">After payment or voucher redemption, the report is generated automatically.</p>
+    </div>
+</section>
+
+<section class="section control-section" id="control">
+    <div class="container control-grid">
+        <div class="control-copy">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="control.eyebrow">Your control</span></div>
+            <h2 class="section-title" data-reveal style="--delay: .06s">
+                <span data-i18n="control.titleA">You decide</span><br>
+                <em data-i18n="control.titleB">what investors see.</em>
+            </h2>
+            <p class="section-intro" data-reveal style="--delay: .1s" data-i18n="control.intro">
+                Organise project documents behind controlled access. Publication and document permissions remain under the owner’s control.
+            </p>
+            <div class="segmented" data-control-tiers role="tablist" aria-label="Publication mode" data-reveal style="--delay: .14s">
+                <button class="segmented__btn is-active" type="button" role="tab" aria-selected="true" data-tier="private" data-i18n="control.private">Private</button>
+                <button class="segmented__btn" type="button" role="tab" aria-selected="false" data-tier="reduced" data-i18n="control.reduced">Reduced</button>
+                <button class="segmented__btn" type="button" role="tab" aria-selected="false" data-tier="extended" data-i18n="control.extended">Extended</button>
+            </div>
+            <p class="control-hint" data-control-hint data-i18n="control.reducedHint">Reduced mode limits detail on the public view.</p>
+        </div>
+
+        <div class="control-preview neu-card" data-control-preview data-reveal="right">
+            <div class="control-preview__head">
+                <div class="score-card__company">
+                    <span class="score-card__mark">M</span>
+                    <div><strong>Meridian</strong><span data-i18n="homeScoring.companyMeta">Climate infrastructure · Seed</span></div>
+                </div>
+                <span class="chip chip--green" data-control-mode data-i18n="control.reduced">Reduced</span>
+            </div>
+            <div class="visibility-list">
+                <div class="visibility-row" data-visible="true"><span data-i18n="control.visibleGrade">Grade and quadrant</span><span class="visibility-badge" data-i18n="control.shown">Shown</span></div>
+                <div class="visibility-row" data-visible="true"><span data-i18n="control.visibleDimensions">Dimension scores</span><span class="visibility-badge" data-i18n="control.shown">Shown</span></div>
+                <div class="visibility-row" data-visible="true"><span data-i18n="control.visibleSummary">Public-safe summary</span><span class="visibility-badge" data-i18n="control.shown">Shown</span></div>
+                <div class="visibility-row" data-visible="false"><span data-i18n="control.visibleStrengths">Public-safe strengths and gaps</span><span class="visibility-badge" data-i18n="control.hidden">Hidden</span></div>
+                <div class="visibility-row" data-visible="false"><span data-i18n="control.visibleHash">Snapshot hash for verification</span><span class="visibility-badge" data-i18n="control.hidden">Hidden</span></div>
+            </div>
+            <div class="control-preview__docs">
+                <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-doc"></use></svg></span><div><strong data-i18n="inside.docDeck">Pitch deck</strong></div><span class="chip chip--green" data-i18n="inside.public">Public</span></div>
+                <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-chart"></use></svg></span><div><strong data-i18n="inside.docModel">Financial model</strong></div><span class="chip" data-i18n="inside.byGrant">By grant</span></div>
+                <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-lock"></use></svg></span><div><strong data-i18n="inside.docCap">Cap table</strong></div><span class="chip chip--gold" data-i18n="inside.private">Private</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section scoring-faq-section">
+    <div class="container scoring-faq-grid">
+        <div class="scoring-faq-copy">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="scoringFaq.eyebrow">Before you start</span></div>
+            <h2 class="section-title" data-reveal style="--delay: .06s">
+                <span data-i18n="scoringFaq.titleA">Clear terms.</span><br>
+                <em data-i18n="scoringFaq.titleB">Your next step.</em>
+            </h2>
+            <p class="section-intro" data-reveal style="--delay: .1s" data-i18n="scoringFaq.intro">
+                Scoring terms, publication and report freshness are part of the product contract — not details hidden after submission.
+            </p>
+            <a class="text-link" href="faq.html" data-reveal><span data-i18n="scoringFaq.all">Read the full FAQ</span><svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </div>
+
+        <div class="accordion" data-accordion data-reveal="right">
+            <div class="acc-item">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="scoring-faq-1" id="scoring-faq-trigger-1">
+                    <span data-i18n="scoringFaq.q1">What do I need to order a scoring?</span>
+                    <span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+                <div class="acc-panel" id="scoring-faq-1" role="region" aria-labelledby="scoring-faq-trigger-1">
+                    <div class="acc-panel__inner"><p data-i18n="scoringFaq.a1">A GBlock account, a Pro Data Room subscription and the company information requested in the scoring flow. After payment or voucher redemption, the report is generated automatically.</p></div>
+                </div>
+            </div>
+            <div class="acc-item">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="scoring-faq-2" id="scoring-faq-trigger-2">
+                    <span data-i18n="scoringFaq.q2">How is the score produced?</span>
+                    <span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+                <div class="acc-panel" id="scoring-faq-2" role="region" aria-labelledby="scoring-faq-trigger-2">
+                    <div class="acc-panel__inner"><p data-i18n="scoringFaq.a2">A versioned, deterministic rubric evaluates weighted dimensions using the Data Room and the owner’s answers. GBlock does not independently verify every input.</p></div>
+                </div>
+            </div>
+            <div class="acc-item">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="scoring-faq-3" id="scoring-faq-trigger-3">
+                    <span data-i18n="scoringFaq.q3">Can I keep the result private?</span>
+                    <span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+                <div class="acc-panel" id="scoring-faq-3" role="region" aria-labelledby="scoring-faq-trigger-3">
+                    <div class="acc-panel__inner"><p data-i18n="scoringFaq.a3">Yes. New reports are private by default. Publication is your manual decision on the project card, and document permissions remain under your control.</p></div>
+                </div>
+            </div>
+            <div class="acc-item">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="scoring-faq-4" id="scoring-faq-trigger-4">
+                    <span data-i18n="scoringFaq.q4">Does a report expire?</span>
+                    <span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+                <div class="acc-panel" id="scoring-faq-4" role="region" aria-labelledby="scoring-faq-trigger-4">
+                    <div class="acc-panel__inner"><p data-i18n="scoringFaq.a4">No. A scoring stays valid while produced by the current engine version. Your latest assessment stays in the catalog with its history; you can score again at any time.</p></div>
+                </div>
+            </div>
+            <div class="acc-item">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="scoring-faq-5" id="scoring-faq-trigger-5">
+                    <span data-i18n="scoringFaq.q5">What does a report cost?</span>
+                    <span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+                <div class="acc-panel" id="scoring-faq-5" role="region" aria-labelledby="scoring-faq-trigger-5">
+                    <div class="acc-panel__inner"><p data-i18n="scoringFaq.a5">A scoring is $35. A Pro Data Room subscription is $35 per month and includes one scoring voucher when you subscribe and one with each monthly renewal. Prices are shown excluding taxes.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section score-form-section" id="score-form">
+    <div class="container">
+        <div class="score-form-card neu-card" data-reveal>
+            <div class="score-form-card__copy">
+                <div class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="scoreForm.eyebrow">Open scoring onboarding</span></div>
+                <h2 data-i18n="scoreForm.title">See what your next round sees.</h2>
+                <p data-i18n="scoreForm.text">Enter your work email to start GBlock scoring onboarding. We will confirm the scoring terms for your project.</p>
+                <div class="score-form-card__paths">
+                    <span data-i18n="scoreForm.path1">Get scored</span>
+                    <span data-i18n="scoreForm.path2">Investor connections</span>
+                    <span data-i18n="scoreForm.path3">Project publication</span>
+                    <span data-i18n="scoreForm.path4">Data Room organization</span>
+                </div>
+            </div>
+            <form class="lead-form lead-form--on-gold" data-lead-form data-source="scoring" novalidate>
+                <div class="field">
+                    <label for="scoringEmail" data-i18n="form.emailLabel">Work email</label>
+                    <div class="field__control">
+                        <svg class="field__icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                        <input id="scoringEmail" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="you@company.com" data-i18n-placeholder="form.emailPlaceholder">
+                        <span class="field__status" aria-hidden="true"><svg><use href="#icon-check"></use></svg></span>
+                    </div>
+                    <p class="field__error" data-error-for="email" role="alert" hidden></p>
+                </div>
+                <div class="field field--check">
+                    <label class="checkbox">
+                        <input type="checkbox" name="consent" required>
+                        <span class="checkbox__box" aria-hidden="true"><svg><use href="#icon-check"></use></svg></span>
+                        <span class="checkbox__text" data-i18n-html="form.consent">I agree to the <a href="legal.html#terms">Terms of Service</a> and <a href="legal.html#privacy">Privacy Policy</a>.</span>
+                    </label>
+                    <p class="field__error" data-error-for="consent" role="alert" hidden></p>
+                </div>
+                <button class="btn btn-dark btn-full" type="submit">
+                    <span data-i18n="scoreForm.cta">Score your project</span>
+                    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                    <span class="btn__spinner" aria-hidden="true"></span>
+                </button>
+                <p class="form-foot" data-i18n="scoreForm.note">Scoring requires a Pro Data Room subscription. Operator-approved free scoring applies only to marked eligible accounts.</p>
+                <p class="form-status" data-form-status role="status" hidden></p>
+            </form>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,218 @@
+<section class="page-hero page-hero--faq">
+    <div class="page-hero__aura" aria-hidden="true"></div>
+    <div class="container page-hero__inner page-hero__inner--center">
+        <div class="page-hero__copy">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="faqPage.eyebrow">Knowledge base</span></div>
+            <h1 class="page-title" data-reveal style="--delay: .05s">
+                <span data-i18n="faqPage.titleA">Frequently asked</span>
+                <em data-i18n="faqPage.titleB">questions.</em>
+            </h1>
+            <p class="page-lead" data-reveal style="--delay: .1s" data-i18n="faqPage.lead">
+                The details behind the club: fees, identity, reputation, deals and scoring. Clear expectations make better connections.
+            </p>
+            <div class="faq-search" data-reveal style="--delay: .15s">
+                <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                <input type="search" id="faqSearch" placeholder="Search a question…" data-i18n-placeholder="faqPage.searchPlaceholder" aria-label="Search questions">
+                <kbd aria-hidden="true">/</kbd>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section faq-page-section">
+    <div class="container faq-layout">
+        <aside class="faq-sidebar" data-reveal>
+            <div class="faq-sidebar__inner">
+                <span class="faq-sidebar__label" data-i18n="faqPage.categories">Categories</span>
+                <nav class="faq-categories" aria-label="FAQ categories">
+                    <button class="is-active" type="button" data-faq-category="all"><span data-i18n="faqPage.all">All questions</span><span data-category-count="all">15</span></button>
+                    <button type="button" data-faq-category="club"><span data-i18n="faqPage.club">The club</span><span data-category-count="club">3</span></button>
+                    <button type="button" data-faq-category="fees"><span data-i18n="faqPage.fees">Commissions &amp; fees</span><span data-category-count="fees">2</span></button>
+                    <button type="button" data-faq-category="kyc"><span data-i18n="faqPage.kyc">Identity verification</span><span data-category-count="kyc">2</span></button>
+                    <button type="button" data-faq-category="stakes"><span data-i18n="faqPage.stakes">Guarantees &amp; stakes</span><span data-category-count="stakes">2</span></button>
+                    <button type="button" data-faq-category="deals"><span data-i18n="faqPage.deals">Deals &amp; disputes</span><span data-category-count="deals">4</span></button>
+                    <button type="button" data-faq-category="scoring"><span data-i18n="faqPage.scoring">Scoring</span><span data-category-count="scoring">2</span></button>
+                </nav>
+                <div class="faq-sidebar__card neu-card">
+                    <span class="faq-sidebar__icon"><svg><use href="#icon-mail"></use></svg></span>
+                    <h2 data-i18n="faqPage.helpTitle">Still have a question?</h2>
+                    <p data-i18n="faqPage.helpText">Write to the support team — a human will answer.</p>
+                    <a class="text-link" href="mailto:support@gblock.club">support@gblock.club<svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+                </div>
+            </div>
+        </aside>
+
+        <div class="faq-main">
+            <div class="faq-main__head" data-reveal>
+                <div>
+                    <span class="faq-main__label" data-i18n="faqPage.showing">Showing</span>
+                    <strong><span data-faq-count>15</span> <span data-i18n="faqPage.questions">questions</span></strong>
+                </div>
+                <button class="btn btn-ghost btn-sm" type="button" data-faq-clear hidden>
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-close"></use></svg>
+                    <span data-i18n="faqPage.clear">Clear filters</span>
+                </button>
+            </div>
+
+            <div class="accordion faq-accordion" data-accordion data-faq-list>
+                <div class="acc-item" data-category="club" data-search="what is gblock who private b2b market club">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-trigger-1">
+                        <span data-i18n="faqPage.q1">What is GBlock?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-1" role="region" aria-labelledby="faq-trigger-1">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a1">GBlock is a private B2B market space for project teams, investors and connectors. It combines Data Rooms, structured scoring and a reputation-based club. GBlock provides technology and information tools; it is not an exchange, broker or settlement platform.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="club" data-search="invitation invite register access email">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-trigger-2">
+                        <span data-i18n="faqPage.q2">Can I request access without an invitation?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-2" role="region" aria-labelledby="faq-trigger-2">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a2">Yes. Anyone can register with an email address; no invitation is needed. Resident status is earned: apply to the waitlist and collect two vouches from members. Ambassadors register through public self-registration.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="club" data-search="cost price free join membership">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-trigger-3">
+                        <span data-i18n="faqPage.q3">Is there a cost to join?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-3" role="region" aria-labelledby="faq-trigger-3">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a3">Registration is free. Paid services include scoring ($35), extra scoring vouchers ($35) and Pro Data Room subscriptions ($35 per month). A fee for an introduction applies only under separate written terms.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="fees" data-search="charge fee commission gblock revenue deal">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-trigger-4">
+                        <span data-i18n="faqPage.q4">What does GBlock charge?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-4" role="region" aria-labelledby="faq-trigger-4">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a4">Registration is free. GBlock takes no automatic commission on deals between members. Paid services are scoring, extra scoring vouchers and Pro Data Room subscriptions. A fee for an introduction applies only under separate written terms.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="fees" data-search="referral rewards ambassador revenue 10 25 percent kyc">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-trigger-5">
+                        <span data-i18n="faqPage.q5">How do referral rewards work?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-5" role="region" aria-labelledby="faq-trigger-5">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a5">You earn a share of GBlock’s own revenue from the people you bring in — scorings, subscriptions and voucher purchases. Rates run from 10% to 25% by reputation tier. The three sponsors above the referring member earn 6%, 3% and 1% and need verified KYC. All rewards from one payment stay within 25%.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="kyc" data-search="kyc identity verification mandatory badge">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-trigger-6">
+                        <span data-i18n="faqPage.q6">Is KYC mandatory?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-6" role="region" aria-labelledby="faq-trigger-6">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a6">No. KYC is not required to register or become a Resident; it adds trust in deals, and counterparties see your verification badge and decide for themselves. Resident status comes from two vouches: the first from any member with approved KYC (or the welcome vouch that comes with an invitation), the second from a KYC-verified Resident.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="kyc" data-search="documents didit provider privacy selfie identity">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-trigger-7">
+                        <span data-i18n="faqPage.q7">Who processes my documents?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-7" role="region" aria-labelledby="faq-trigger-7">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a7">Verification runs through Didit, our external verification provider. Your document and selfie go to the provider. GBlock receives the result of the check and the data needed to record and apply it, as described in the Privacy Policy.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="stakes" data-search="invite stake reputation returned expires rejected">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-8" id="faq-trigger-8">
+                        <span data-i18n="faqPage.q8">What happens to an invite stake?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-8" role="region" aria-labelledby="faq-trigger-8">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a8">If the invite is rejected or expires, the staked reputation returns to you automatically. Invite stakes reserve 10 reputation points per invite; they are returned on activation or expiry.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="stakes" data-search="reputation earned events deals community standing">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-9" id="faq-trigger-9">
+                        <span data-i18n="faqPage.q9">How is reputation earned?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-9" role="region" aria-labelledby="faq-trigger-9">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a9">Reputation events accrue from completed deals, community actions and standing. You see every event, with its reason, in your reputation dashboard. Ambassadors start with a 30-point floor; invitees can receive a 10-point welcome grant.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="deals" data-search="market open launch dealflow blocks secondary demand board">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-10" id="faq-trigger-10">
+                        <span data-i18n="faqPage.q10">Is the market open at launch?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-10" role="region" aria-labelledby="faq-trigger-10">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a10">No. The market opens later: blocks, the Secondary Market, the Demand Board and deal threads are switched on separately after launch, and no date is set. The answers in this section describe how deals will work once the market opens.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="deals" data-search="platform read deal thread operator privacy messages">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-11" id="faq-trigger-11">
+                        <span data-i18n="faqPage.q11">Can the platform read my deal thread?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-11" role="region" aria-labelledby="faq-trigger-11">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a11">Once the market opens: yes — operators oversee deal threads to protect both parties; a disclaimer is shown inside every thread.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="deals" data-search="dispute raise operator complaint resolve deal">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-12" id="faq-trigger-12">
+                        <span data-i18n="faqPage.q12">How do I raise a dispute?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-12" role="region" aria-labelledby="faq-trigger-12">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a12">Once the market opens, use the Dispute button inside the deal thread. The thread stays open; the operator reviews the complaint and resolves it according to the platform rules.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="deals" data-search="deal silent inactivity reminders closed penalty 14 days">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-13" id="faq-trigger-13">
+                        <span data-i18n="faqPage.q13">What if a deal goes silent?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-13" role="region" aria-labelledby="faq-trigger-13">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a13">Both parties get reminders after 1, 2 and 3 days of inactivity and a final warning after 7 days. If there is no activity for 14 days and the final warning was sent at least 7 days earlier, the deal closes automatically. The seller then loses 20 reputation points or half their current score, whichever is larger; the buyer is not penalised.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="scoring" data-search="scoring report expire engine version history">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-14" id="faq-trigger-14">
+                        <span data-i18n="faqPage.q14">Does a scoring report expire?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-14" role="region" aria-labelledby="faq-trigger-14">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a14">No. A scoring does not expire with time: it stays valid while produced by the current scoring engine version. Your latest assessment stays in the catalog with its history. You can score again at any time; each paid Data Room month includes one scoring voucher.</p></div>
+                    </div>
+                </div>
+
+                <div class="acc-item" data-category="scoring" data-search="report public private publish project card scoring">
+                    <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-15" id="faq-trigger-15">
+                        <span data-i18n="faqPage.q15">Is my report public?</span><span class="acc-icon" aria-hidden="true"><i></i><i></i></span>
+                    </button>
+                    <div class="acc-panel" id="faq-15" role="region" aria-labelledby="faq-trigger-15">
+                        <div class="acc-panel__inner"><p data-i18n="faqPage.a15">Only if you publish it. New reports are private by default; publication is your manual decision on the project card.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="empty-state empty-state--faq" data-faq-empty hidden>
+                <div class="empty-state__icon"><svg><use href="#icon-search"></use></svg></div>
+                <h2 data-i18n="faqPage.emptyTitle">No questions match your search.</h2>
+                <p data-i18n="faqPage.emptyText">Try another phrase or clear the filters.</p>
+                <button class="btn btn-glass" type="button" data-faq-clear><span data-i18n="faqPage.clear">Clear filters</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section faq-contact-section">
+    <div class="container">
+        <div class="faq-contact" data-reveal>
+            <div>
+                <span class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span><span data-i18n="faqPage.contactEyebrow">Talk to a human</span></span>
+                <h2 data-i18n="faqPage.contactTitle">A question we haven’t answered?</h2>
+                <p data-i18n="faqPage.contactText">Write to support or join the TECH HY community. Registration links and invitations are sent only from an official gblock.club address.</p>
+            </div>
+            <div class="faq-contact__actions">
+                <a class="btn btn-gold" href="mailto:support@gblock.club"><svg class="icon icon-sm" aria-hidden="true"><use href="#icon-mail"></use></svg><span>support@gblock.club</span></a>
+                <a class="btn btn-dark" href="https://t.me/TECH_HY_VC/6" target="_blank" rel="noopener noreferrer"><span data-i18n="faqPage.community">TECH HY community</span><svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="gblockMarkTitle">
+    <title id="gblockMarkTitle">GBlock</title>
+    <defs>
+        <linearGradient id="gblockTop" x1="9" y1="8" x2="55" y2="42" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff4cb"/>
+            <stop offset=".48" stop-color="#e7c98b"/>
+            <stop offset="1" stop-color="#b58d4a"/>
+        </linearGradient>
+        <linearGradient id="gblockLeft" x1="7" y1="20" x2="34" y2="59" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#c9a760"/>
+            <stop offset="1" stop-color="#6d5226"/>
+        </linearGradient>
+        <linearGradient id="gblockRight" x1="32" y1="28" x2="58" y2="50" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f0d79b"/>
+            <stop offset="1" stop-color="#8e6c34"/>
+        </linearGradient>
+        <linearGradient id="gblockGlow" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f4e0b0" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#f4e0b0" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <path d="M32 3 59 18.5v27L32 61 5 45.5v-27L32 3Z" fill="url(#gblockGlow)" opacity=".25"/>
+    <path d="M32 4.5 57.5 19v25L32 58.5 6.5 44V19L32 4.5Z" fill="none" stroke="#f4e0b0" stroke-opacity=".24" stroke-width=".9"/>
+    <path d="m32 5 25 14-25 14L7 19 32 5Z" fill="url(#gblockTop)"/>
+    <path d="M7 19 32 33v25L7 44V19Z" fill="url(#gblockLeft)"/>
+    <path d="M57 19 32 33v25l25-14V19Z" fill="url(#gblockRight)"/>
+    <path d="m32 33 25-14M7 19l25 14v25" fill="none" stroke="#fff7e0" stroke-opacity=".32" stroke-width=".8"/>
+    <path d="M14 26v9.5l8.5 4.8v-9.6L14 26Z" fill="#fff7e0" opacity=".16"/>
+    <path d="M38 38.5c1.7 1.5 3.9 2.3 6.6 2.3 2.1 0 3.7-.5 4.9-1.4v-4.2h-5.7v-3.4h9.3v9.8c-2 1.9-5 3-8.7 3-5.6 0-9.6-3.7-9.6-9.4 0-5.8 4.1-9.5 10-9.5 3.2 0 5.9.9 7.8 2.5l-2.4 3.3c-1.5-1.2-3.3-1.9-5.4-1.9-3.6 0-6.1 2.3-6.1 5.6 0 3.4 2.4 5.7 6 5.7Z" fill="#2b2412" opacity=".72"/>
+</svg>

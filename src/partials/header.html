@@ -1,0 +1,89 @@
+<header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+        <a class="brand" href="index.html" aria-label="GBlock — home">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                    <defs>
+                        <linearGradient id="cubeTop" x1="8" y1="10" x2="56" y2="42" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#fff3c9"/>
+                            <stop offset=".5" stop-color="#e6c67c"/>
+                            <stop offset="1" stop-color="#9f7a3b"/>
+                        </linearGradient>
+                        <linearGradient id="cubeLeft" x1="8" y1="20" x2="34" y2="58" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#c1a05b"/>
+                            <stop offset="1" stop-color="#6b5227"/>
+                        </linearGradient>
+                        <linearGradient id="cubeRight" x1="32" y1="30" x2="58" y2="50" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#e2c581"/>
+                            <stop offset="1" stop-color="#84652f"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 4 58 18v28L32 60 6 46V18L32 4Z" fill="none" stroke="rgba(244,224,174,.28)" stroke-width="1"/>
+                    <path d="m32 4 26 14-26 14L6 18 32 4Z" fill="url(#cubeTop)"/>
+                    <path d="M6 18 32 32v28L6 46V18Z" fill="url(#cubeLeft)"/>
+                    <path d="M58 18 32 32v28l26-14V18Z" fill="url(#cubeRight)"/>
+                    <path d="m32 32 26-14M6 18l26 14v28" fill="none" stroke="rgba(255,247,224,.35)" stroke-width=".8"/>
+                    <path d="M14 25v9l8 4.5v-9L14 25Z" fill="rgba(255,255,255,.12)"/>
+                </svg>
+            </span>
+            <span class="brand-word">GBlock</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+            <a href="projects.html" data-nav="projects" data-i18n="nav.projects">Projects</a>
+            <a href="scoring.html" data-nav="scoring" data-i18n="nav.scoring">Scoring</a>
+            <a href="index.html#for-whom" data-nav="for-whom" data-i18n="nav.forWhom">For whom</a>
+            <a href="index.html#principles" data-nav="principles" data-i18n="nav.principles">Principles</a>
+            <a href="faq.html" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+            <div class="lang-switch" role="group" aria-label="Language / Язык">
+                <span class="lang-switch__thumb" aria-hidden="true"></span>
+                <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang-btn="ru" aria-pressed="false">RU</button>
+            </div>
+            <a class="login-link" href="login.html" data-i18n="nav.login">Log in</a>
+            <a class="btn btn-gold btn-sm header-cta" href="index.html#join">
+                <span data-i18n="nav.join">Join GBlock</span>
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+                <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-menu-close></div>
+    <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="mobile-menu__top">
+            <span class="mobile-menu__eyebrow" data-i18n="menu.eyebrow">Private-markets club</span>
+            <button class="icon-btn" type="button" data-menu-close aria-label="Close menu">
+                <svg><use href="#icon-close"></use></svg>
+            </button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Mobile">
+            <a href="projects.html"><span>01</span><span data-i18n="nav.projects">Projects</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="scoring.html"><span>02</span><span data-i18n="nav.scoring">Scoring</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="index.html#for-whom"><span>03</span><span data-i18n="nav.forWhom">For whom</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="index.html#principles"><span>04</span><span data-i18n="nav.principles">Principles</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="faq.html"><span>05</span><span data-i18n="nav.faq">FAQ</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="ambassador.html"><span>06</span><span data-i18n="nav.ambassador">Ambassador</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="legal.html"><span>07</span><span data-i18n="nav.legal">Legal</span><svg><use href="#icon-arrow-up-right"></use></svg></a>
+        </nav>
+        <div class="mobile-menu__footer">
+            <div class="lang-switch lang-switch--wide" role="group" aria-label="Language / Язык">
+                <span class="lang-switch__thumb" aria-hidden="true"></span>
+                <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">English</button>
+                <button type="button" class="lang-switch__btn" data-lang-btn="ru" aria-pressed="false">Русский</button>
+            </div>
+            <a class="btn btn-gold" href="index.html#join" data-menu-close>
+                <span data-i18n="nav.join">Join GBlock</span>
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </a>
+            <a class="mobile-menu__login" href="login.html" data-i18n="nav.login">Log in</a>
+        </div>
+    </div>
+</div>

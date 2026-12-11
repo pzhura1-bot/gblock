@@ -1,0 +1,17 @@
+# Runtime data
+backend/data/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local QA harness
+qa-preview.html

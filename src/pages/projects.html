@@ -1,0 +1,192 @@
+<section class="page-hero page-hero--projects">
+    <div class="page-hero__aura" aria-hidden="true"></div>
+    <div class="container page-hero__inner">
+        <div class="page-hero__copy">
+            <div class="eyebrow" data-reveal><span class="eyebrow__dot"></span><span data-i18n="projects.eyebrow">Primary market</span></div>
+            <h1 class="page-title" data-reveal style="--delay: .05s">
+                <span data-i18n="projects.titleA">Every project</span>
+                <em data-i18n="projects.titleB">with a GBlock card.</em>
+            </h1>
+            <p class="page-lead" data-reveal style="--delay: .1s" data-i18n="projects.lead">
+                Open a card for the scoring summary, public Data Room documents and the investor contact flow.
+            </p>
+            <div class="page-hero__meta" data-reveal style="--delay: .15s">
+                <span class="chip chip--gold"><span class="status-dot"></span><span data-i18n="projects.previewChip">Design preview · Demo projects</span></span>
+                <span class="chip" data-i18n="projects.marketLater">Market opens later</span>
+            </div>
+        </div>
+        <div class="page-hero__aside" data-reveal="right">
+            <div class="market-status neu-card">
+                <div class="market-status__top">
+                    <span data-i18n="projects.marketStatus">Market status</span>
+                    <span class="status-pill status-pill--dark"><span class="status-dot"></span><span data-i18n="projects.soon">Soon</span></span>
+                </div>
+                <div class="market-status__orbit" aria-hidden="true">
+                    <span class="market-status__ring"></span>
+                    <span class="market-status__ring market-status__ring--two"></span>
+                    <span class="market-status__core"><svg><use href="#icon-cube"></use></svg></span>
+                    <i class="market-status__star market-status__star--one"></i>
+                    <i class="market-status__star market-status__star--two"></i>
+                </div>
+                <p data-i18n="projects.marketStatusText">Data Rooms and scoring at launch. Dealflow and introductions follow when the market opens.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section projects-section">
+    <div class="container">
+        <div class="filter-bar" data-project-filters data-reveal>
+            <div class="filter-bar__head">
+                <span class="filter-bar__title"><svg aria-hidden="true"><use href="#icon-filter"></use></svg><span data-i18n="projects.filters">Filters</span></span>
+                <span class="filter-bar__count"><strong data-project-count>0</strong> <span data-i18n="projects.projectsCount">projects</span></span>
+            </div>
+
+            <div class="filter-bar__grid">
+                <label class="select-field">
+                    <span data-i18n="projects.assetClass">Asset class</span>
+                    <div class="select-field__control">
+                        <select name="asset">
+                            <option value="all" data-i18n="projects.allClasses">All classes</option>
+                            <option value="classic" data-i18n="projects.classic">Classic (equity / SAFE)</option>
+                            <option value="web3" data-i18n="projects.web3">Web3 (token / SAFT)</option>
+                        </select>
+                        <svg aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+                    </div>
+                </label>
+
+                <label class="select-field">
+                    <span data-i18n="projects.sector">Sector</span>
+                    <div class="select-field__control">
+                        <select name="sector">
+                            <option value="all" data-i18n="projects.allSectors">All sectors</option>
+                            <option value="climate" data-i18n="projects.climate">Climate infrastructure</option>
+                            <option value="health" data-i18n="projects.health">Digital health</option>
+                            <option value="fintech" data-i18n="projects.fintech">Fintech infrastructure</option>
+                            <option value="ai" data-i18n="projects.ai">Applied AI</option>
+                            <option value="space" data-i18n="projects.space">Space &amp; deep tech</option>
+                            <option value="commerce" data-i18n="projects.commerce">Commerce</option>
+                        </select>
+                        <svg aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+                    </div>
+                </label>
+
+                <label class="select-field">
+                    <span data-i18n="projects.stage">Stage</span>
+                    <div class="select-field__control">
+                        <select name="stage">
+                            <option value="all" data-i18n="projects.allStages">All stages</option>
+                            <option value="seed" data-i18n="stages.seed">Seed</option>
+                            <option value="series-a" data-i18n="stages.seriesA">Series A</option>
+                            <option value="series-b" data-i18n="stages.seriesB">Series B</option>
+                            <option value="pre-ipo" data-i18n="stages.preIpo">Pre-IPO</option>
+                        </select>
+                        <svg aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+                    </div>
+                </label>
+
+                <label class="search-field">
+                    <span data-i18n="projects.search">Search</span>
+                    <div class="search-field__control">
+                        <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                        <input type="search" name="q" autocomplete="off" placeholder="Meridian, climate…" data-i18n-placeholder="projects.searchPlaceholder">
+                    </div>
+                </label>
+
+                <button class="btn btn-ghost btn-sm filter-bar__reset" type="button" data-filter-reset>
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-close"></use></svg>
+                    <span data-i18n="projects.reset">Reset</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="project-grid project-grid--full" data-project-grid="full" aria-live="polite"></div>
+
+        <div class="empty-state" data-project-empty hidden>
+            <div class="empty-state__icon"><svg><use href="#icon-search"></use></svg></div>
+            <h2 data-i18n="projects.emptyTitle">No projects match these filters.</h2>
+            <p data-i18n="projects.emptyText">A company appears here once its owner publishes it with a completed scoring report.</p>
+            <button class="btn btn-glass" type="button" data-filter-reset><span data-i18n="projects.reset">Reset</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></button>
+        </div>
+
+        <div class="fictional-note" data-reveal>
+            <svg aria-hidden="true"><use href="#icon-eye"></use></svg>
+            <span data-i18n="projects.disclaimer">These are synthetic preview cards, not live offerings. A company appears here once its owner publishes a completed scoring report. No allocation or investment offer is implied.</span>
+        </div>
+    </div>
+</section>
+
+<section class="section projects-cta">
+    <div class="container">
+        <div class="projects-cta__card neu-card" data-reveal>
+            <div class="projects-cta__copy">
+                <div class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="projects.ctaEyebrow">Understand the signal</span></div>
+                <h2 data-i18n="projects.ctaTitle">How scoring works.</h2>
+                <p data-i18n="projects.ctaText">Potential and Readiness are separate axes, each scored from 0 to 150. The report connects both scores to dimension evidence and a practical roadmap.</p>
+                <div class="projects-cta__actions">
+                    <a class="btn btn-gold" href="scoring.html"><span data-i18n="projects.ctaScoring">Explore scoring</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+                    <a class="text-link" href="index.html#join"><span data-i18n="projects.ctaJoin">Join GBlock</span><svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+                </div>
+            </div>
+            <div class="projects-cta__chart" aria-hidden="true">
+                <div class="mini-map">
+                    <span class="mini-map__grid"></span>
+                    <span class="mini-map__dot mini-map__dot--one"></span>
+                    <span class="mini-map__dot mini-map__dot--two"></span>
+                    <span class="mini-map__dot mini-map__dot--three"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<dialog class="project-dialog" id="projectDialog" aria-labelledby="projectDialogTitle">
+    <div class="project-dialog__surface">
+        <button class="icon-btn project-dialog__close" type="button" data-dialog-close aria-label="Close">
+            <svg><use href="#icon-close"></use></svg>
+        </button>
+        <div class="project-dialog__cover" data-dialog-cover>
+            <span class="project-dialog__mark" data-dialog-mark>M</span>
+            <span class="chip chip--gold" data-i18n="projects.fictionalCard">Fictional preview</span>
+        </div>
+        <div class="project-dialog__body">
+            <div class="project-dialog__head">
+                <div>
+                    <span class="project-dialog__meta" data-dialog-meta></span>
+                    <h2 id="projectDialogTitle" data-dialog-title></h2>
+                </div>
+                <span class="chip chip--outline" data-dialog-stage></span>
+            </div>
+            <p class="project-dialog__summary" data-dialog-summary></p>
+
+            <div class="project-dialog__scores">
+                <div>
+                    <span data-i18n="scoring.potential">Potential</span>
+                    <strong data-dialog-potential>121</strong><small>/ 150</small>
+                </div>
+                <div>
+                    <span data-i18n="scoring.readiness">Readiness</span>
+                    <strong data-dialog-readiness>96</strong><small>/ 150</small>
+                </div>
+                <div>
+                    <span data-i18n="projects.quadrant">Quadrant</span>
+                    <strong data-dialog-quadrant>Q2</strong><small>&nbsp;</small>
+                </div>
+            </div>
+
+            <div class="project-dialog__room">
+                <h3 data-i18n="projects.publicRoom">Public Data Room</h3>
+                <div class="docs docs--compact">
+                    <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-doc"></use></svg></span><div><strong data-i18n="projects.deck">Pitch deck</strong><span data-i18n="projects.deckMeta">Public overview</span></div><span class="chip chip--green" data-i18n="inside.public">Public</span></div>
+                    <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-chart"></use></svg></span><div><strong data-i18n="projects.summary">Scoring summary</strong><span data-i18n="projects.summaryMeta">Reduced view</span></div><span class="chip" data-i18n="inside.byGrant">By grant</span></div>
+                    <div class="doc-row"><span class="doc-icon"><svg><use href="#icon-lock"></use></svg></span><div><strong data-i18n="projects.diligence">Diligence files</strong><span data-i18n="projects.diligenceMeta">Available after access</span></div><span class="chip chip--gold" data-i18n="inside.private">Private</span></div>
+                </div>
+            </div>
+
+            <div class="project-dialog__foot">
+                <p data-i18n="projects.modalNote">Scroll is available to signed-in members. Request an introduction through the club.</p>
+                <a class="btn btn-gold" href="index.html#join"><span data-i18n="projects.requestAccess">Request access</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+        </div>
+    </div>
+</dialog>

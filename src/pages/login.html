@@ -1,0 +1,65 @@
+<section class="auth-section">
+    <div class="auth-aura" aria-hidden="true"></div>
+    <div class="container auth-layout">
+        <div class="auth-copy" data-reveal>
+            <a class="auth-back" href="index.html"><svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg><span data-i18n="login.back">Back to home</span></a>
+            <div class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="login.eyebrow">Secure email access</span></div>
+            <h1 class="page-title">
+                <span data-i18n="login.titleA">Sign in</span>
+                <em data-i18n="login.titleB">to GBlock.</em>
+            </h1>
+            <p class="page-lead" data-i18n="login.lead">Enter your account email to receive a one-time sign-in link.</p>
+            <div class="auth-points">
+                <div><span class="auth-points__icon"><svg><use href="#icon-lock"></use></svg></span><div><strong data-i18n="login.point1">No password</strong><p data-i18n="login.point1Text">Only a secure magic link, sent to your inbox.</p></div></div>
+                <div><span class="auth-points__icon"><svg><use href="#icon-shield"></use></svg></span><div><strong data-i18n="login.point2">Protected access</strong><p data-i18n="login.point2Text">Links expire quickly and work only once.</p></div></div>
+                <div><span class="auth-points__icon"><svg><use href="#icon-mail"></use></svg></span><div><strong data-i18n="login.point3">Official sender</strong><p data-i18n="login.point3Text">Registration links arrive only from an official gblock.club address.</p></div></div>
+            </div>
+        </div>
+
+        <div class="auth-card-wrap" data-reveal="right">
+            <div class="auth-card neu-card">
+                <div class="auth-card__head">
+                    <span class="auth-card__icon"><svg><use href="#icon-mail"></use></svg></span>
+                    <span class="chip chip--green"><span class="status-dot"></span><span data-i18n="login.secure">Secure link</span></span>
+                </div>
+                <h2 data-i18n="login.formTitle">Sign in with email.</h2>
+                <p data-i18n="login.formText">We’ll send a one-time link. No password needed.</p>
+
+                <form class="lead-form" data-lead-form data-source="login" novalidate>
+                    <div class="field">
+                        <label for="loginEmail" data-i18n="form.emailLabel">Work email</label>
+                        <div class="field__control">
+                            <svg class="field__icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                            <input id="loginEmail" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="you@company.com" data-i18n-placeholder="form.emailPlaceholder">
+                            <span class="field__status" aria-hidden="true"><svg><use href="#icon-check"></use></svg></span>
+                        </div>
+                        <p class="field__error" data-error-for="email" role="alert" hidden></p>
+                    </div>
+                    <div class="field field--check">
+                        <label class="checkbox">
+                            <input type="checkbox" name="consent" required>
+                            <span class="checkbox__box" aria-hidden="true"><svg><use href="#icon-check"></use></svg></span>
+                            <span class="checkbox__text" data-i18n-html="login.consent">I agree to the <a href="legal.html#terms">Terms of Service</a> and <a href="legal.html#privacy">Privacy Policy</a>.</span>
+                        </label>
+                        <p class="field__error" data-error-for="consent" role="alert" hidden></p>
+                    </div>
+                    <button class="btn btn-gold btn-full" type="submit">
+                        <span data-i18n="login.cta">Send magic link</span>
+                        <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                        <span class="btn__spinner" aria-hidden="true"></span>
+                    </button>
+                    <p class="form-status" data-form-status role="status" hidden></p>
+                </form>
+
+                <div class="auth-card__foot">
+                    <span data-i18n="login.new">New to GBlock?</span>
+                    <a href="index.html#join" data-i18n="login.create">Create your account.</a>
+                </div>
+            </div>
+            <p class="auth-note">
+                <svg aria-hidden="true"><use href="#icon-eye"></use></svg>
+                <span data-i18n="login.note">For this design preview, the magic-link flow is simulated. No email is sent from the demo.</span>
+            </p>
+        </div>
+    </div>
+</section>
