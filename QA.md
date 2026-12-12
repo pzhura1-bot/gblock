@@ -1,6 +1,6 @@
 # QA — GBlock redesign
 
-Дата: 11 декабря 2026  
+Дата: 11–12 декабря 2026  
 Сборка: `python3 build.py` (8 страниц, CSS + i18n)  
 Окружение: Linux, Python 3.14, Chromium 152 (встроенный браузер OpenCode), локальный сервер `backend/server.py` на `127.0.0.1:8000`.
 
@@ -70,10 +70,11 @@ python3 -m unittest discover -s tests -v
 
 - Репозиторий: `pzhura1-bot/gblock` (public), ветка `main`, источник Pages — корень.
 - Pages build: `built`, опубликовано 53 файла; в ветке нет `backend/data/`, `__pycache__` и токенов.
-- Live-проверка: 5/5 ключевых ресурсов (HTML, CSS, JS, SVG, projects.html) отвечают 200 с корректным MIME.
+- Live-проверка: все 8 страниц и ключевые ресурсы (CSS, JS, SVG, OG-обложка) отвечают 200 с корректным MIME; неизвестный путь и `/backend/data/leads.jsonl` — 404.
+- Canonical, `og:url`, `og:image` и `twitter:image` на всех страницах абсолютные и указывают на `https://pzhura1-bot.github.io/gblock/`.
 - `https://pzhura1-bot.github.io/gblock/` — 200, заголовок и RU-контент на месте, ошибок в консоли нет.
 - `https://pzhura1-bot.github.io/gblock/backend/data/leads.jsonl` — 404.
-- Live-форма: `POST /api/leads` на Pages возвращает 404 → форма показывает «Демо-режим: заявка сохранена в этом браузере», запись появляется в `localStorage`, на сервер ничего не уходит.
+- Live-форма на главной и `login.html`: `POST /api/leads` на Pages возвращает 404 → форма показывает «Демо-режим: заявка сохранена в этом браузере», запись появляется в `localStorage`, на сервер ничего не уходит.
 - Live EN/RU: переключение обновляет заголовок, H1, CTA, `<html lang>` и `localStorage`.
 
 ## API: фактические ответы
@@ -101,6 +102,7 @@ python3 -m unittest discover -s tests -v
 5. **Токен GitHub нельзя коммитить** — добавлен `.gitignore`, автотест на `ghp_…`, публикация выполняется только через API с переменной окружения.
 6. **Lighthouse Projects 98: heading-order** — карточки проектов рендерятся как `h3` сразу после `h1`; добавлен скрытый `h2` «Карточки проектов» и утилита `.sr-only`. Итог: 100.
 7. **Служебный файл заявок мог попасть в публикацию** — исключение `backend/data/` исправлено, ветка `main` содержит 53 файла без runtime-данных; проверено, что URL `…/backend/data/leads.jsonl` отдаёт 404.
+8. **Относительные `og:image`/`twitter:image` и отсутствие canonical** — добавлены `og:url`, абсолютные обложки и canonical на всех страницах; базовый URL вынесен в `SITE_URL` в `build.py`, метаданные проверяются автотестом.
 
 ## Известные ограничения
 
