@@ -112,6 +112,17 @@ class StaticSiteTestCase(unittest.TestCase):
                 self.assertEqual(
                     parsed.metas.get("viewport"), "width=device-width, initial-scale=1.0"
                 )
+                base = "https://pzhura1-bot.github.io/gblock/"
+                expected = base if page == "index.html" else base + page
+                self.assertEqual(parsed.metas.get("og:url"), expected)
+                self.assertEqual(
+                    parsed.metas.get("og:image"), base + "assets/img/og-cover.png"
+                )
+                self.assertEqual(
+                    parsed.metas.get("twitter:image"), base + "assets/img/og-cover.png"
+                )
+                raw = (ROOT / page).read_text(encoding="utf-8")
+                self.assertIn(f'<link rel="canonical" href="{expected}">', raw)
                 self.assertEqual(parsed.lang_buttons, {"en", "ru"})
                 self.assertEqual(len(parsed.ids), len(set(parsed.ids)), "duplicate ids")
         self.assertEqual(len(titles), len(PAGES), "page titles should be unique")

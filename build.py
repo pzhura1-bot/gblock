@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 LANG = SRC / "lang"
+SITE_URL = "https://pzhura1-bot.github.io/gblock/"
 
 PAGES = {
     "index": {
@@ -139,11 +140,14 @@ def build() -> list[Path]:
     built: list[Path] = []
     for name, config in PAGES.items():
         content = read(SRC / "pages" / f"{name}.html")
+        page_url = SITE_URL if name == "index" else f"{SITE_URL}{name}.html"
         html = (
             layout.replace("{{TITLE}}", config["title"])
             .replace("{{DESCRIPTION}}", config["description"])
             .replace("{{TITLE_KEY}}", config["title_key"])
             .replace("{{DESC_KEY}}", config["desc_key"])
+            .replace("{{SITE_URL}}", SITE_URL)
+            .replace("{{PAGE_URL}}", page_url)
             .replace("{{HEAD_EXTRA}}", config["extra"])
             .replace("{{PAGE}}", name)
             .replace("{{SPRITE}}", sprite)
